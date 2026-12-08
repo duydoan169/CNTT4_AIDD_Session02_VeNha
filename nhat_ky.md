@@ -7,7 +7,7 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 | 1    | A    | d7b2903               | Hỏi trước | src/filters.js | 14 test, 7 pass, 7 fail | Giữ | 3/3 test Phần A đạt, các test còn lỗi thuộc B, C, D chưa triển khai                  |
 | 2    | B    | 16c1e4a               | Hỏi trước | src/report.js  | 14 test, 9 pass, 5 fail | Giữ | 2/2 test Phần B đạt, Phần A tiếp tục đạt; các test còn lỗi thuộc C, D chưa triển khai |
 | 3    | C    | 678210f               | Hỏi trước | src/tasks.js   | 14 test, 12 pass, 2 fail | Giữ | 3/3 test Phần C đạt; A, B tiếp tục đạt; 2 test còn lỗi thuộc Phần D chưa triển khai  |
-| -    | D    | -                     | Không dùng agent | -              | 14 test, 12 pass| Giữ | 3/3 test Phần D đạt; A, B, C tiếp tục đạt                                            |
+| -    | D    | 30c4d19               | Không dùng agent | -              | 14 test, 12 pass| Giữ | 3/3 test Phần D đạt; A, B, C tiếp tục đạt                                            |
 
 ## Yêu cầu đã gửi
 
